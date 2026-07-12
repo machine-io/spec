@@ -1,0 +1,35 @@
+name: 痛点 / Pain point
+description: 描述一个生产现场的真实问题 / A concrete problem seen in production
+title: "[Pain] "
+labels: ["pain-point", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述 / What is the problem?
+      description: 现场发生了什么？谁受影响？/ What happens on the ground, and who is affected?
+      placeholder: 例：注塑车间换模后首件检验依赖老师傅目检，平均耗时 40 分钟，夜班没有老师傅时不良品流出率明显上升。
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: 行业 / 工艺环节 (Industry / process step)
+      placeholder: 例：注塑 / 首件检验
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 目前怎么解决 / How is it handled today?
+      placeholder: 人工、Excel、现有软件、或者干脆不解决……
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影响有多大 / How big is the impact?
+      description: 时间、金钱、质量、安全——能给数字最好 / Time, money, quality, safety — numbers welcome
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息 / Anything else?
+      description: 数据条件、设备情况、约束等 / Data availability, equipment, constraints, etc.
